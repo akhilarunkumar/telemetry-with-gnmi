@@ -1,0 +1,24 @@
+# gNMI Telemetry Collector Configuration
+
+collector:
+  target_address: "localhost"
+  target_port: 50051
+
+  subscriptions:
+    - path: "/system/cpu/utilization"
+      mode: "stream"
+    - path: "/system/memory/used"
+      mode: "stream"
+    - path: "/system/network/interfaces"
+      mode: "stream"
+    - path: "/system/os/uptime"
+      mode: "stream"
+
+  output:
+    format: "json"
+    # file: "/var/log/gnmi-collector.jsonl"
+
+tls:
+  enabled: false
+  insecure: true
+  # ca_file: "/path/to/ca.crt"

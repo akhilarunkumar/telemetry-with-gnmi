@@ -1,0 +1,18 @@
+# Build output
+bin/
+/server
+/collector
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test output
+*.test
+coverage.out

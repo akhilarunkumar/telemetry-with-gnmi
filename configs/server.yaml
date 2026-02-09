@@ -1,0 +1,17 @@
+# gNMI Telemetry Server Configuration
+
+server:
+  address: "0.0.0.0"
+  port: 50051
+  sampling_interval: 100ms
+
+metrics:
+  cpu: true
+  memory: true
+  network: true
+  os: true
+
+tls:
+  enabled: false
+  # cert_file: "/path/to/server.crt"
+  # key_file: "/path/to/server.key"
